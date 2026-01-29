@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "848177909662",
+    "project_id": "authproj-a1691",
+    "storage_bucket": "authproj-a1691.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848177909662:android:a9ad7d41989a31741e508f",
+        "android_client_info": {
+          "package_name": "com.example.singup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVvhcibWRB2fu10PBxytliFvNSCaH2SSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848177909662:android:46c08cc813300ee61e508f",
+        "android_client_info": {
+          "package_name": "com.example.smartnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVvhcibWRB2fu10PBxytliFvNSCaH2SSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
